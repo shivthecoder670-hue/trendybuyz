@@ -1,0 +1,10 @@
+.verified-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: var(--cta-color);
+  color: white;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}

@@ -1,0 +1,14 @@
+/* global UI resets & palette */
+:root {
+  --bg-color: #F9F9F9;
+  --text-color: #1A1A1A;
+  --cta-color: #0066FF; /* electric cobalt blue */
+  --secondary-bg: #eaeaea;
+}
+
+.App {
+  background: var(--bg-color);
+  min-height: 100vh;
+  color: var(--text-color);
+  font-family: 'Helvetica Neue', sans-serif;
+}

@@ -1,0 +1,33 @@
+.price-match {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Helvetica Neue', sans-serif;
+  font-size: 0.9rem;
+  gap: 1rem;
+}
+.store-block {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.store-name {
+  text-transform: capitalize;
+  font-weight: 600;
+  color: var(--text-color);
+}
+.store-price {
+  margin: 0.25rem 0;
+  color: var(--text-color);
+}
+.cta {
+  background: var(--cta-color);
+  color: white;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.cta:hover {
+  opacity: 0.9;
+}
